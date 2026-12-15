@@ -1,2 +1,3 @@
-# Kabir — Beyond the Road
-React/Vite and Three.js portfolio. Run `npm install` then `npm run dev`. Production: `npm run build`; deploy `dist` to Vercel (Vite preset). The car is procedural, not a licensed photorealistic model. Drag the canvas to orbit; scroll to move along the road. ADAS is an illustrative sensor simulation. Hash navigation works on static hosts. Recruiter mode removes WebGL. The two Credly links are intentionally not mapped to specific badges until verified. The résumé includes the original contact information. Edit src.jsx for content and style.css for design.
+# Beyond Intelligence — Monochrome V5
+
+Run `npm install` then `npm run dev`. Build with `npm run build`; deploy dist on Vercel. Canvas 2D projects mathematical 3D points without WebGL.

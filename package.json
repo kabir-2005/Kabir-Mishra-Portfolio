@@ -1,1 +1,1 @@
-{"name":"kabir-beyond-the-road","version":"1.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"dependencies":{"react":"^18.3.1","react-dom":"^18.3.1","three":"^0.170.0","vite":"^5.4.0"}}
+{"name":"kabir-beyond-intelligence","version":"4.0.0","type":"module","scripts":{"dev":"vite","build":"vite build","preview":"vite preview"},"devDependencies":{"vite":"^5.4.0"}}
